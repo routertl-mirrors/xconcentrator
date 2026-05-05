@@ -1,0 +1,4 @@
+vhdl work ctrl_v1_0_S00_AXI.vhd
+vhdl work bnet_concentrator_wrapper.vhd
+include xcnc
+xdc target.xdc

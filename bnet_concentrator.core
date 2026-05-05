@@ -1,0 +1,18 @@
+CAPI=2:
+
+name: :bnet:bnet
+
+filesets:
+  rtl:
+    files:
+      - src/bnet_concentrator.vhd
+      - src/bnet_find_target.vhd
+      - src/bnet_pkg.vhd
+      - src/concentrator_switch.vhd
+    file_type: vhdlSource-2008
+    logical_name: bnet
+
+targets:
+  default:
+    filesets:
+      - rtl

@@ -1,0 +1,17 @@
+library ieee;
+use ieee.std_logic_1164.all;
+use ieee.numeric_std.all;
+library work;
+
+package benes_ctrl_pkg is
+
+subtype t_sw_ctrl is std_ulogic_vector(31 downto 0);
+type ta_sw_ctrl is array(natural range <>) of t_sw_ctrl;
+
+function sw_control (
+    constant occupancy : unsigned(3 downto 0);
+    constant valid : std_logic_vector(15 downto 0))
+    return std_logic_vector;
+     
+constant c_sw_ctrl : ta_sw_ctrl(1024*1024-1 downto 0) := (
+

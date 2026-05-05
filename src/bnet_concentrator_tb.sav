@@ -1,0 +1,181 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Tue Dec  5 21:58:56 2023
+[*]
+[dumpfile] "/home/xl/ise_projects/CBM_concentrator/xconcentrator/sim/bnet_concentrator_tb.ghw"
+[dumpfile_mtime] "Tue Dec  5 21:57:24 2023"
+[dumpfile_size] 11970929
+[savefile] "/home/xl/ise_projects/CBM_concentrator/xconcentrator/sim/bnet_concentrator_tb.sav"
+[timestart] 78760000
+[size] 2180 1839
+[pos] 993 0
+*-24.249443 78180000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] top.
+[treeopen] top.bnet_concentrator_tb.
+[sst_width] 371
+[signals_width] 200
+[sst_expanded] 1
+[sst_vpaned_height] 664
+@420
+top.bnet_concentrator_tb.data_i[0].payload
+@28
+top.bnet_concentrator_tb.data_i[0].valid
+@420
+top.bnet_concentrator_tb.data_i[1].payload
+@28
+top.bnet_concentrator_tb.data_i[1].valid
+@420
+top.bnet_concentrator_tb.data_i[2].payload
+@28
+top.bnet_concentrator_tb.data_i[2].valid
+@420
+top.bnet_concentrator_tb.data_i[3].payload
+@28
+top.bnet_concentrator_tb.data_i[3].valid
+@420
+top.bnet_concentrator_tb.data_i[4].payload
+@28
+top.bnet_concentrator_tb.data_i[4].valid
+@420
+top.bnet_concentrator_tb.data_i[5].payload
+@28
+top.bnet_concentrator_tb.data_i[5].valid
+@420
+top.bnet_concentrator_tb.data_i[6].payload
+@28
+top.bnet_concentrator_tb.data_i[6].valid
+@420
+top.bnet_concentrator_tb.data_i[7].payload
+@28
+top.bnet_concentrator_tb.data_i[7].valid
+@420
+top.bnet_concentrator_tb.data_i[8].payload
+@28
+top.bnet_concentrator_tb.data_i[8].valid
+@420
+top.bnet_concentrator_tb.data_i[9].payload
+@28
+top.bnet_concentrator_tb.data_i[9].valid
+@420
+top.bnet_concentrator_tb.data_i[10].payload
+@28
+top.bnet_concentrator_tb.data_i[10].valid
+@420
+top.bnet_concentrator_tb.data_i[11].payload
+@28
+top.bnet_concentrator_tb.data_i[11].valid
+@420
+top.bnet_concentrator_tb.data_i[12].payload
+@28
+top.bnet_concentrator_tb.data_i[12].valid
+@420
+top.bnet_concentrator_tb.data_i[13].payload
+@28
+top.bnet_concentrator_tb.data_i[13].valid
+@420
+top.bnet_concentrator_tb.data_i[14].payload
+@28
+top.bnet_concentrator_tb.data_i[14].valid
+@420
+top.bnet_concentrator_tb.data_i[15].payload
+@28
+top.bnet_concentrator_tb.data_i[15].valid
+@420
+top.bnet_concentrator_tb.data_i[16].payload
+@28
+top.bnet_concentrator_tb.data_i[16].valid
+@420
+top.bnet_concentrator_tb.data_i[17].payload
+@28
+top.bnet_concentrator_tb.data_i[17].valid
+@420
+top.bnet_concentrator_tb.data_i[18].payload
+@28
+top.bnet_concentrator_tb.data_i[18].valid
+@420
+top.bnet_concentrator_tb.data_i[19].payload
+@28
+top.bnet_concentrator_tb.data_i[19].valid
+@420
+top.bnet_concentrator_tb.data_i[20].payload
+@28
+top.bnet_concentrator_tb.data_i[20].valid
+@420
+top.bnet_concentrator_tb.data_i[21].payload
+@28
+top.bnet_concentrator_tb.data_i[21].valid
+@420
+top.bnet_concentrator_tb.data_i[22].payload
+@28
+top.bnet_concentrator_tb.data_i[22].valid
+@420
+top.bnet_concentrator_tb.data_i[23].payload
+@28
+top.bnet_concentrator_tb.data_i[23].valid
+@420
+top.bnet_concentrator_tb.data_i[24].payload
+@28
+top.bnet_concentrator_tb.data_i[24].valid
+@420
+top.bnet_concentrator_tb.data_i[25].payload
+@28
+top.bnet_concentrator_tb.data_i[25].valid
+@420
+top.bnet_concentrator_tb.data_i[26].payload
+@28
+top.bnet_concentrator_tb.data_i[26].valid
+@420
+top.bnet_concentrator_tb.data_i[27].payload
+@28
+top.bnet_concentrator_tb.data_i[27].valid
+@420
+top.bnet_concentrator_tb.data_i[28].payload
+@28
+top.bnet_concentrator_tb.data_i[28].valid
+@420
+top.bnet_concentrator_tb.data_i[29].payload
+@28
+top.bnet_concentrator_tb.data_i[29].valid
+@420
+top.bnet_concentrator_tb.data_i[30].payload
+@28
+top.bnet_concentrator_tb.data_i[30].valid
+@420
+top.bnet_concentrator_tb.data_i[31].payload
+@28
+top.bnet_concentrator_tb.data_i[31].valid
+@420
+top.bnet_concentrator_tb.data_o[0]
+top.bnet_concentrator_tb.data_o[1]
+top.bnet_concentrator_tb.data_o[2]
+top.bnet_concentrator_tb.data_o[3]
+top.bnet_concentrator_tb.data_o[4]
+top.bnet_concentrator_tb.data_o[5]
+top.bnet_concentrator_tb.data_o[6]
+top.bnet_concentrator_tb.data_o[7]
+top.bnet_concentrator_tb.data_o[8]
+top.bnet_concentrator_tb.data_o[9]
+top.bnet_concentrator_tb.data_o[10]
+top.bnet_concentrator_tb.data_o[11]
+top.bnet_concentrator_tb.data_o[12]
+top.bnet_concentrator_tb.data_o[13]
+top.bnet_concentrator_tb.data_o[14]
+top.bnet_concentrator_tb.data_o[15]
+top.bnet_concentrator_tb.data_o[16]
+top.bnet_concentrator_tb.data_o[17]
+top.bnet_concentrator_tb.data_o[18]
+top.bnet_concentrator_tb.data_o[19]
+top.bnet_concentrator_tb.data_o[20]
+top.bnet_concentrator_tb.data_o[21]
+top.bnet_concentrator_tb.data_o[22]
+top.bnet_concentrator_tb.data_o[23]
+top.bnet_concentrator_tb.data_o[24]
+top.bnet_concentrator_tb.data_o[25]
+top.bnet_concentrator_tb.data_o[26]
+top.bnet_concentrator_tb.data_o[27]
+top.bnet_concentrator_tb.data_o[28]
+top.bnet_concentrator_tb.data_o[29]
+top.bnet_concentrator_tb.data_o[30]
+top.bnet_concentrator_tb.data_o[31]
+[pattern_trace] 1
+[pattern_trace] 0

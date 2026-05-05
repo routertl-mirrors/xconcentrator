@@ -1,0 +1,20 @@
+);
+
+end package benes_ctrl_pkg;
+ 
+package body  benes_ctrl_pkg is
+
+  function sw_control (
+    constant occupancy : unsigned(3 downto 0);
+    constant valid : std_logic_vector(15 downto 0))
+    return std_logic_vector is
+    variable res : std_logic_vector(31 downto 0);
+    variable nr : integer;
+  begin
+    nr := to_integer(occupancy) * 65536 + to_integer(unsigned(valid));
+    res := std_logic_vector(c_sw_ctrl(nr));
+    return res;
+  end;
+  
+end package body benes_ctrl_pkg;
+

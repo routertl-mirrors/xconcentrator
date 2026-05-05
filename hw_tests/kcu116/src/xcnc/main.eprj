@@ -1,0 +1,5 @@
+vhdl work bnet_def_pkg.vhd
+vhdl work bnet_pkg.vhd
+vhdl work bnet_concentrator.vhd
+vhdl work bnet_find_target.vhd
+vhdl work concentrator_switch.vhd

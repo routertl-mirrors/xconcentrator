@@ -1,0 +1,2 @@
+modprobe uio_pci_generic
+echo 32ab c02c > /sys/bus/pci/drivers/uio_pci_generic/new_id
